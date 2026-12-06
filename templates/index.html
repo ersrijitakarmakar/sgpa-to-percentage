@@ -15,69 +15,39 @@
     <!-- Navigation Bar -->
     <nav class="navbar">
         <div class="nav-container">
-
-            <a href="/" class="logo">
-                <span class="logo-icon">S</span>
-                <span>Grade<span class="logo-highlight">Calc</span></span>
-            </a>
+            <div class="logo-container">
+                <a href="/" class="logo"><span class="logo-icon">S</span><span>Grade<span class="logo-highlight">Calc</span></span></a>
+            </div>
 
             <ul class="nav-links">
                 <li><a href="/" class="active">Home</a></li>
-                <li><a href="#about">About</a></li>
-                <li><a href="#formula">Formula</a></li>
             </ul>
-
         </div>
     </nav>
 
-
     <!-- Hero Section -->
     <section class="hero">
-
         <div class="hero-content">
-
-            <span class="hero-tag">
-                UNIVERSITY STUDENT TOOL
-            </span>
-
-            <h1>
-                Calculate Your <br>
-                <span>SGPA to Percentage</span>
-            </h1>
-
-            <p>
-                Convert your Semester Grade Point Average (SGPA)
-                into percentage easily, accurately and instantly.
-            </p>
-
+            <span class="hero-tag">university student tool</span>
+            <h1>Calculate Your <br><span>SGPA to Percentage</span></h1>
+            <p>Convert your Semester Grade Point Average (SGPA) into percentage easily, accurately and instantly.</p>
         </div>
-
     </section>
 
 
     <!-- Calculator Section -->
     <main class="main-container">
-
         <div class="calculator-card">
-
             <div class="card-header">
-
                 <div class="calculator-icon">%</div>
-
                 <h2>SGPA Calculator</h2>
-
                 <p>Enter your semester SGPA below</p>
-
             </div>
-
 
             <!-- Calculator Form -->
             <form action="/" method="POST">
-
-                <label for="sgpa">Enter Your SGPA</label>
-
+                <label for="sgpa">Enter Your SGPA :</label>
                 <div class="input-wrapper">
-
                     <input
                         type="number"
                         id="sgpa"
@@ -86,11 +56,10 @@
                         min="0"
                         max="10"
                         step="0.01"
+                        value="{{ sgpa }}"
                         required
                     >
-
-                    <span class="input-suffix">/ 10</span>
-
+                   
                 </div>
 
                 <small class="input-help">
@@ -99,90 +68,50 @@
 
                 <button type="submit" class="calculate-btn">
                     Calculate Percentage
-                    <span>→</span>
                 </button>
 
             </form>
-
 
             <!-- Result Section -->
             {% if percentage is not none %}
 
                 <div class="result-box">
-
                     {% if percentage == "Invalid input" %}
-
                         <h3>Invalid Input</h3>
                         <p>Please enter a valid SGPA value.</p>
-
                     {% else %}
-
-                        <span class="result-label">
-                            YOUR CONVERTED PERCENTAGE
-                        </span>
-
+                        <span class="result-label">YOUR CONVERTED PERCENTAGE</span>
                         <h2>{{ percentage }}%</h2>
-
-                        <p>
-                            Your SGPA has been successfully converted.
-                        </p>
-
+                        <p>Your SGPA has been successfully converted.</p>
                     {% endif %}
-
                 </div>
-
             {% endif %}
-
         </div>
 
 
         <!-- Formula Section -->
         <section class="formula-section" id="formula">
-
             <h2>How is the percentage calculated?</h2>
-
-            <p>
-                We use the following conversion formula:
-            </p>
+            <p>We use the following conversion formula:</p>
 
             <div class="formula-box">
-
                 Percentage = (SGPA - 0.75) × 10
-
             </div>
 
             <div class="example-box">
-
                 <h3>Example Calculation</h3>
-
                 <p>If your SGPA is 8.50:</p>
-
-                <p class="calculation">
-                    (8.50 - 0.75) × 10 = 77.50%
-                </p>
-
+                <p class="calculation">(8.50 - 0.75) × 10 = 77.50%</p>
             </div>
 
-            <p class="disclaimer">
-                Note: This calculator uses the conversion formula
-                specified in its implementation. Please verify the
-                official conversion formula applicable to your university.
-            </p>
-
+            <p class="disclaimer"> Note: This calculator uses the conversion formula specified in its implementation. Please verify the official conversion formula applicable to your university.</p>
         </section>
 
 
         <!-- About Section -->
         <section class="about-section" id="about">
-
             <h2>About GradeCalc</h2>
-
-            <p>
-                GradeCalc is a simple and user-friendly tool designed
-                to help university students convert their SGPA into
-                percentage without manual calculations.
-            </p>
-
+            <p>GradeCalc is a simple and user-friendly tool designed to help university students convert their SGPA into percentage without manua calculations.</p>
         </section>
 
     </main>
@@ -190,11 +119,7 @@
 
     <!-- Footer -->
     <footer class="footer">
-
-        <p>
-            © 2026 GradeCalc. Made for University Students.
-        </p>
-
+        <p>© 2026 GradeCalc. Made for University Students.</p>
     </footer>
 
 </body>

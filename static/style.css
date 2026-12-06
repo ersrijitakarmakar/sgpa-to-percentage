@@ -28,7 +28,7 @@ body {
     width: 100%;
     background: #ffffff;
     border-bottom: 1px solid #e8edf4;
-    padding: 18px 8%;
+    padding: 16px 10px;
 }
 
 .nav-container {
@@ -38,7 +38,10 @@ body {
     max-width: 1200px;
     margin: auto;
 }
-
+.logo-container{
+    max-width: 200px;
+    margin: auto;
+}
 .logo {
     display: flex;
     align-items: center;
@@ -65,23 +68,9 @@ body {
 }
 
 .nav-links {
-    display: flex;
-    gap: 32px;
-    list-style: none;
+    display: none;
 }
 
-.nav-links a {
-    text-decoration: none;
-    color: #64748b;
-    font-size: 14px;
-    font-weight: 600;
-    transition: 0.3s;
-}
-
-.nav-links a:hover,
-.nav-links a.active {
-    color: #2563eb;
-}
 
 
 /* =========================
@@ -92,35 +81,32 @@ body {
     background: linear-gradient(
         120deg,
         #102b62,
-        #2563eb
+        #292c33
     );
-
-    padding: 75px 20px 120px;
+    padding: 50px 0;
     text-align: center;
     color: white;
 }
 
 .hero-content {
-    max-width: 750px;
-    margin: auto;
+    
 }
 
 .hero-tag {
-    display: inline-block;
-    padding: 7px 16px;
+    text-transform: uppercase;
     border: 1px solid rgba(255,255,255,0.3);
+    padding: 5px 10px;
     border-radius: 30px;
-    font-size: 11px;
-    letter-spacing: 1.5px;
+    font-size: 12px;
+    letter-spacing: 1.7px;
     font-weight: 700;
-    margin-bottom: 22px;
 }
 
 .hero h1 {
-    font-size: 46px;
+    margin-top: 20px;
+    font-size: 45px;
     line-height: 1.2;
     font-weight: 800;
-    margin-bottom: 20px;
 }
 
 .hero h1 span {
@@ -129,22 +115,24 @@ body {
 
 .hero p {
     font-size: 16px;
+    font-weight: 600;
     color: #dbeafe;
     max-width: 580px;
     margin: auto;
+    margin-top: 15px;
+    margin-bottom: 20px;
 }
 
 
 /* =========================
    MAIN CONTAINER
 ========================= */
-
-.main-container {
-    max-width: 850px;
-    margin: -65px auto 0;
+ .main-container {
+    max-width: 750px;
+    margin: auto;
     padding: 0 20px;
     position: relative;
-}
+} 
 
 
 /* =========================
@@ -153,20 +141,20 @@ body {
 
 .calculator-card {
     background: white;
-    padding: 40px;
     border-radius: 18px;
+    margin: -30px auto 0;
     box-shadow: 0 15px 45px rgba(15, 23, 42, 0.10);
     border: 1px solid #edf1f7;
+    padding: 0 30px;
 }
 
 .card-header {
     text-align: center;
-    margin-bottom: 32px;
 }
 
 .calculator-icon {
-    width: 55px;
-    height: 55px;
+    width: 45px;
+    height: 45px;
     background: #eff6ff;
     color: #2563eb;
     display: flex;
@@ -175,18 +163,17 @@ body {
     border-radius: 15px;
     font-size: 27px;
     font-weight: 700;
-    margin: 0 auto 15px;
+    margin: 10px auto 0;
 }
 
 .card-header h2 {
-    font-size: 26px;
-    margin-bottom: 5px;
+    font-size: 24px;
 }
 
 .card-header p {
     color: #64748b;
-    font-size: 14px;
-}
+    font-size: 16px;
+} 
 
 
 /* =========================
@@ -196,7 +183,7 @@ body {
 form label {
     display: block;
     font-weight: 700;
-    font-size: 14px;
+    font-size: 20px;
     margin-bottom: 10px;
 }
 
@@ -206,10 +193,10 @@ form label {
 
 .input-wrapper input {
     width: 100%;
-    padding: 17px 65px 17px 18px;
+    padding: 10px;
     border: 1px solid #dbe2ea;
     border-radius: 10px;
-    font-size: 17px;
+    font-size: 12px;
     outline: none;
     color: #172033;
     transition: 0.3s;
@@ -220,22 +207,14 @@ form label {
     box-shadow: 0 0 0 4px rgba(37, 99, 235, 0.10);
 }
 
-.input-suffix {
-    position: absolute;
-    right: 18px;
-    top: 50%;
-    transform: translateY(-50%);
-    color: #64748b;
-    font-size: 14px;
-    font-weight: 600;
-}
+
 
 .input-help {
     display: block;
     color: #94a3b8;
     font-size: 12px;
     margin-top: 8px;
-}
+} 
 
 
 /* =========================
@@ -244,12 +223,13 @@ form label {
 
 .calculate-btn {
     width: 100%;
-    padding: 16px;
+    padding: 10px 0;
     background: #2563eb;
     color: white;
     border: none;
     border-radius: 10px;
-    margin-top: 25px;
+    margin-top: 10px;
+    margin-bottom: 20px;
     font-size: 15px;
     font-weight: 700;
     cursor: pointer;
@@ -276,9 +256,9 @@ form label {
     background: #eff6ff;
     border: 1px solid #bfdbfe;
     border-radius: 12px;
-    padding: 25px;
-    margin-top: 28px;
+    padding: 10px;
     text-align: center;
+    margin-bottom: 20px;
 }
 
 .result-label {
@@ -289,9 +269,8 @@ form label {
 }
 
 .result-box h2 {
-    font-size: 42px;
+    font-size: 30px;
     color: #1d4ed8;
-    margin: 8px 0;
 }
 
 .result-box p {
@@ -305,14 +284,13 @@ form label {
 ========================= */
 
 .formula-section {
-    margin-top: 65px;
+    margin: 30px;
     text-align: center;
 }
 
 .formula-section h2,
 .about-section h2 {
     font-size: 25px;
-    margin-bottom: 12px;
 }
 
 .formula-section > p {
@@ -325,9 +303,9 @@ form label {
     color: #1d4ed8;
     font-size: 21px;
     font-weight: 700;
-    padding: 25px 15px;
+    padding: 5px 10px;
     border-radius: 12px;
-    margin: 25px 0;
+    margin: 20px;
     border: 1px dashed #93b4f8;
 }
 
@@ -357,7 +335,7 @@ form label {
 }
 
 .disclaimer {
-    margin-top: 20px;
+    margin: 20px;
     font-size: 12px !important;
     color: #94a3b8 !important;
 }
@@ -368,15 +346,13 @@ form label {
 ========================= */
 
 .about-section {
-    margin-top: 60px;
     text-align: center;
-    padding: 30px 15px;
 }
 
 .about-section p {
     color: #64748b;
     font-size: 15px;
-    max-width: 650px;
+    max-width: 580px;
     margin: auto;
 }
 
@@ -389,8 +365,8 @@ form label {
     background: #102b62;
     color: #cbd5e1;
     text-align: center;
-    padding: 22px 15px;
-    margin-top: 60px;
+    padding: 16px 10px;
+    margin-top: 40px;
     font-size: 13px;
 }
 
@@ -438,7 +414,7 @@ form label {
     }
 
     .result-box h2 {
-        font-size: 34px;
+        font-size: 25px;
     }
 
     .formula-section h2,
